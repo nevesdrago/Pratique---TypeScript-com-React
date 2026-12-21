@@ -1,0 +1,1 @@
+export const API_URL = 'https://6b296bc19778255df633df1d.mockapi.io/books'
